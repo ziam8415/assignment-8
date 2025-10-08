@@ -6,7 +6,7 @@ const Card = ({ data }) => {
   //console.log(data);
   return (
     <div className="text-left bg-white p-2 rounded shadow ">
-      <img src={data.image} alt="" />
+      <img className="bg-white rounded-2xl pb-3" src={data.image} alt="" />
       <h1>{data.title}</h1>
       <div className="flex justify-between items-center py-2">
         <div className="flex items-center justify-center gap-1 text-green-500">
