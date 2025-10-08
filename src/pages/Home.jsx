@@ -5,8 +5,10 @@ import TrendingApps from "../components/TrendingApps";
 const Home = () => {
   return (
     <div>
-      <Bannar></Bannar>
-      <TrendingApps></TrendingApps>
+      <div>
+        <Bannar></Bannar>
+        <TrendingApps></TrendingApps>
+      </div>
     </div>
   );
 };

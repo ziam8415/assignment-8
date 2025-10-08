@@ -1,20 +1,21 @@
 import React from "react";
 import { FaGithub } from "react-icons/fa";
-import { Link } from "react-router";
+import { Link, NavLink } from "react-router";
+import "./nav.css";
 
 const Navbar = () => {
   const link = (
-    <>
-      <Link to="/">
+    <nav className="flex">
+      <NavLink to="/" end>
         <li className="m-2 font-semibold">Home</li>
-      </Link>
-      <Link to="/apps">
+      </NavLink>
+      <NavLink to="/apps">
         <li className="m-2 font-semibold">Apps</li>
-      </Link>
-      <Link to="/installation">
+      </NavLink>
+      <NavLink to="/installation">
         <li className="m-2 font-semibold">Installation</li>
-      </Link>
-    </>
+      </NavLink>
+    </nav>
   );
   return (
     <div className="navbar text-black shadow-sm">
@@ -55,7 +56,7 @@ const Navbar = () => {
         <ul className="menu menu-horizontal px-1">{link}</ul>
       </div>
       <div className="navbar-end  ">
-        <Link to="https://github.com/ProgrammingHero1/B12-A08-Hero-Apps.git">
+        <Link to="https://github.com/ziam8415/assignment-8.git">
           <a className="flex items-center gap-2 px-4 py-2 text-2xl rounded text-white font-bold bg-gradient-to-r from-indigo-500 to-purple-600">
             <FaGithub /> Contribute
           </a>

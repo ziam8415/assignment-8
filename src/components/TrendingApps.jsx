@@ -1,10 +1,14 @@
 import React from "react";
 import useData from "../Hooks/useData";
 import Card from "./Card";
+import { Link } from "react-router";
+import SkeletonLoader from "../components/skeletonLoader";
 
 const TrendingApps = () => {
   const { data } = useData();
-  const featuredData = data.slice(0, 4);
+  const featuredData = data.slice(0, 8);
+  const { loading } = useData();
+  //console.log(loading);
 
   //console.log(data);
   return (
@@ -13,11 +17,21 @@ const TrendingApps = () => {
       <p className="text-gray-600">
         Explore All Trending Apps on the Market developed by us
       </p>
-      <div className="w-11/12 mx-auto grid grid-cols-4 gap-3 py-5">
-        {featuredData.map((data) => (
-          <Card key={data.id} data={data}></Card>
-        ))}
-      </div>
+      {loading ? (
+        <SkeletonLoader />
+      ) : (
+        <div className="w-11/12 mx-auto grid grid-cols-2 md:grid-cols-4 gap-1 md:gap-3 py-5">
+          {featuredData.map((data) => (
+            <Card key={data.id} data={data}></Card>
+          ))}
+        </div>
+      )}
+
+      <Link to="/apps">
+        <button className="px-4 py-2 text-2xl rounded text-white font-bold bg-gradient-to-r from-indigo-500 to-purple-600">
+          Show All
+        </button>
+      </Link>
     </div>
   );
 };
