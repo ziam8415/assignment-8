@@ -19,13 +19,7 @@ const Apps = () => {
     : data;
 
   //console.log(searchData);
-  if (searchData.length === 0) {
-    return (
-      <div>
-        <AppsNotFund></AppsNotFund>
-      </div>
-    );
-  } else {
+  if (searchData.length !== 0) {
     return (
       <div>
         <div className="text-center w-11/12 mx-auto">
@@ -73,6 +67,12 @@ const Apps = () => {
             </div>
           )}
         </div>
+      </div>
+    );
+  } else {
+    return (
+      <div>
+        <AppsNotFund></AppsNotFund>
       </div>
     );
   }
