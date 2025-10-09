@@ -5,6 +5,7 @@ import Home from "../../pages/Home";
 import Apps from "../../pages/Apps";
 import Installation from "../../pages/Installation";
 import Eroor from "../../pages/Eroor";
+import AppDetails from "../../pages/AppDetails";
 
 const router = createBrowserRouter([
   {
@@ -24,6 +25,10 @@ const router = createBrowserRouter([
       {
         path: "/installation",
         element: <Installation></Installation>,
+      },
+      {
+        path: "/appdetails/:id",
+        element: <AppDetails></AppDetails>,
       },
     ],
   },
