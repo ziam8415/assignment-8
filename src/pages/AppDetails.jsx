@@ -42,7 +42,7 @@ const AppDetails = () => {
         <div>
           <div className="flex items-center md:w-10/12 mx-auto pl-2 gap-3">
             <div className="w-3/12 justify-center items-center ">
-              <img src={`.${product.image}`} alt="" />
+              <img className="rounded-xl" src={`.${product.image}`} alt="" />
             </div>
             <div className=" w-full md:pl-5">
               <div>
@@ -109,7 +109,7 @@ const AppDetails = () => {
             </div>
           </div>
 
-          <div className="w-10/12 mx-auto">
+          <div className="w-10/12 mx-auto pt-5 pb-10">
             <h1 className="font-semibold">Description</h1>
             <p className="text-gray-500 py-3">{product.description}</p>
             <p className="text-gray-500">

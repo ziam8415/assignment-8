@@ -20,7 +20,7 @@ const TrendingApps = () => {
       {loading ? (
         <SkeletonLoader />
       ) : (
-        <div className="w-11/12 mx-auto grid grid-cols-2 md:grid-cols-4 gap-1 md:gap-3 py-5">
+        <div className="w-11/12 mx-auto grid grid-cols-2 md:grid-cols-4 gap-1 md:gap-5 py-5">
           {featuredData.map((data) => (
             <Card key={data.id} data={data}></Card>
           ))}

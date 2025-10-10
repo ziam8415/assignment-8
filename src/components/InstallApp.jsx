@@ -17,7 +17,7 @@ const InstallApp = ({ app, setInstallApp }) => {
     <div className="shadow rounded-2xl my-2 flex flex-col md:flex-row md:justify-between items-center">
       <div className="flex items-center  gap-3">
         <div className="w-20">
-          <img src={app.image} alt="" />
+          <img className="rounded-xl" src={app.image} alt="" />
         </div>
         <div>
           <h1 className="text-2xl font-bold">{app.title}</h1>

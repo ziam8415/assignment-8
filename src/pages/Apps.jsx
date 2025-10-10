@@ -60,7 +60,7 @@ const Apps = () => {
           {loading ? (
             <SkeletonLoader />
           ) : (
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-1 md:gap-3 py-5">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-1 md:gap-4 py-5">
               {searchData.map((d) => (
                 <Card key={d.id} data={d}></Card>
               ))}
