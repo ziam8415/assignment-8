@@ -72,7 +72,13 @@ const Apps = () => {
   } else {
     return (
       <div>
-        <AppsNotFund></AppsNotFund>
+        {loading ? (
+          <SkeletonLoader />
+        ) : (
+          <div>
+            <AppsNotFund></AppsNotFund>
+          </div>
+        )}
       </div>
     );
   }
